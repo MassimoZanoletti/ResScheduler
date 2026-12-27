@@ -1,0 +1,11 @@
+# Copiare in publish.config (escluso da git) e compilare.
+# Credenziali FTP di Aruba (le stesse del File Manager del pannello).
+# HOST: nome del server FTP di Aruba (quello del certificato TLS); ftp.basketsarezzo.com punta allo stesso
+# server ma il certificato non lo copre. Con una VPN attiva (es. NordVPN) Aruba non risponde: va spenta.
+HOST=ftplnx02.aruba.it
+USER=
+PASSWORD=
+# Cartella remota di destinazione, relativa alla radice FTP
+REMOTE_DIR=/www.basketsarezzo.com/code/bbs
+# yes = FTPS (FTP cifrato con TLS, consigliato); no = FTP semplice
+TLS=yes

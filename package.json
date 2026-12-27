@@ -8,6 +8,7 @@
     "build": ".bin\\build.bat",
     "start": ".bin\\start.bat",
     "production": ".bin\\production.bat",
+    "publish": ".bin\\publish.bat",
     "lint": "ng lint"
   },
   "private": true,
